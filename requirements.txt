@@ -1,0 +1,7 @@
+streamlit
+bs4
+requests
+langchain
+openai
+google-generativeai
+gradio
